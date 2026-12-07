@@ -1,56 +1,61 @@
-# Welcome to your Expo app 👋
+# Callicore
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Callicore is a modern mobile event planning app designed to simplify how people discover, create, and plan events.
 
-## Get started
+## Overview
 
-1. Install dependencies
+I built Callicore to make event planning a more intuitive, personalized, and visually engaging experience. The project combines mobile application development, thoughtful user experience design, and AI-assisted engineering.
 
-   ```bash
-   npm install
-   ```
+## Core Features
 
-2. Start the app
+- Event discovery and exploration
+- Personalized event planning
+- Event creation and selection
+- Visual inspiration for event aesthetics
+- Mobile-first interface
 
-   ```bash
-   npx expo start
-   ```
+## Tech Stack
 
-In the output, you'll find options to open the app in a
+| Technology | Purpose |
+|---|---|
+| React Native | Mobile application development |
+| Expo | Cross-platform development |
+| TypeScript | Application logic and type safety |
+| JavaScript | Application functionality |
+| Claude Code | AI-assisted development and debugging |
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## Development Approach
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+I built Callicore using Claude Code as an AI development partner, leveraging it to translate product ideas into functional features, develop interface components, troubleshoot issues, and refine the application.
 
-## Get a fresh project
+The project explores how AI-assisted development can accelerate the journey from product concept to implementation.
 
-When you're ready, run:
+## Getting Started
 
-```bash
-npm run reset-project
-```
+Clone the repository:
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+`git clone https://github.com/adobamenphoebe/callicore.git`
 
-### Other setup steps
+Navigate to the project:
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+`cd callicore`
 
-## Learn more
+Install dependencies:
 
-To learn more about developing your project with Expo, look at the following resources:
+`npm install`
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+Start the application:
 
-## Join the community
+`npx expo start`
 
-Join our community of developers creating universal apps.
+## Project Status
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Callicore is an ongoing personal project focused on improving the event planning experience through technology and thoughtful design.
+
+## Author
+
+Phoebe Adobamen
+
+## License
+
+MIT License
