@@ -1,56 +1,46 @@
 # Callicore
 
-Callicore is a modern mobile event planning app designed to simplify how people discover, create, and plan events.
+**Dream it. Design it. Bring it to life.**
 
-## Overview
+Callicore is a mobile event planning application that brings creative inspiration and practical planning together in one place. From exploring wedding color palettes to organizing budgets and guest lists, Callicore is designed to make planning feel less overwhelming and more personal.
 
-I built Callicore to make event planning a more intuitive, personalized, and visually engaging experience. The project combines mobile application development, thoughtful user experience design, and AI-assisted engineering.
+## Features
 
-## Core Features
+- **Personalized onboarding** — Select an event type and customize the planning experience.
+- **Dual planning modes** — Explore creative ideas for fun or plan a real event.
+- **Interactive color exploration** — Discover curated color combinations and filter palettes by aesthetic.
+- **Design & decor** — Organize visual inspiration, florals, furniture and tablescapes.
+- **Event dashboard** — A centralized space for event details, checklists, budgets, guests and vendors.
 
-- Event discovery and exploration
-- Personalized event planning
-- Event creation and selection
-- Visual inspiration for event aesthetics
-- Mobile-first interface
+## Built With
 
-## Tech Stack
+- React Native
+- Expo
+- TypeScript
+- JavaScript
+- Claude Code
 
-| Technology | Purpose |
-|---|---|
-| React Native | Mobile application development |
-| Expo | Cross-platform development |
-| TypeScript | Application logic and type safety |
-| JavaScript | Application functionality |
-| Claude Code | AI-assisted development and debugging |
+## Development Process
 
-## Development Approach
+I built Callicore from concept to a working mobile prototype using Claude Code as an AI-assisted development partner.
 
-I built Callicore using Claude Code as an AI development partner, leveraging it to translate product ideas into functional features, develop interface components, troubleshoot issues, and refine the application.
+My development process involved product ideation, UI/UX design, feature implementation, iterative testing through Expo Go, debugging and refining the mobile experience based on real-device feedback.
 
-The project explores how AI-assisted development can accelerate the journey from product concept to implementation.
+## App Preview
+
 
 ## Getting Started
 
-Clone the repository:
-
-`git clone https://github.com/adobamenphoebe/callicore.git`
-
-Navigate to the project:
-
-`cd callicore`
-
-Install dependencies:
-
-`npm install`
-
-Start the application:
-
-`npx expo start`
+```bash
+git clone https://github.com/adobamenphoebe/callicore.git
+cd callicore
+npm install
+npx expo start
+```
 
 ## Project Status
 
-Callicore is an ongoing personal project focused on improving the event planning experience through technology and thoughtful design.
+In active development.
 
 ## Author
 
@@ -58,4 +48,4 @@ Phoebe Adobamen
 
 ## License
 
-MIT License
+MIT
